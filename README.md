@@ -1,1 +1,1 @@
-# 3d-models
+# 3d-models in this repo are available under Creative Commons BY-SA 4.0 license
