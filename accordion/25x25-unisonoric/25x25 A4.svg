@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="-105 -148.5 210 297">
+  <style>
+    rect {
+      fill: none;
+      stroke: #2563eb;
+      stroke-width: 0.5;
+    }
+  </style>
+
+  <!-- A4 Sheet Background / Border -->
+  <rect x="-105" y="-148.5" width="210" height="297" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.2" />
+
+  <!-- Main Drawing Group (Centered at Origin 0,0) -->
+  <g>
+    <!-- Side Non-Rotated Columns -->
+    <g id="side-columns">
+      <!-- Outer Column (13 squares, center at x = -91.0, exactly 14mm from left page edge -105) -->
+      <rect x="-98.0" y="-115.0" width="14" height="14" />
+      <rect x="-98.0" y="-97.0" width="14" height="14" />
+      <rect x="-98.0" y="-79.0" width="14" height="14" />
+      <rect x="-98.0" y="-61.0" width="14" height="14" />
+      <rect x="-98.0" y="-43.0" width="14" height="14" />
+      <rect x="-98.0" y="-25.0" width="14" height="14" />
+      <rect x="-98.0" y="-7.0" width="14" height="14" />
+      <rect x="-98.0" y="11.0" width="14" height="14" />
+      <rect x="-98.0" y="29.0" width="14" height="14" />
+      <rect x="-98.0" y="47.0" width="14" height="14" />
+      <rect x="-98.0" y="65.0" width="14" height="14" />
+      <rect x="-98.0" y="83.0" width="14" height="14" />
+      <rect x="-98.0" y="101.0" width="14" height="14" />
+
+      <!-- Inner Column (12 squares, center at x = -71.0, 20mm column center distance) -->
+      <rect x="-78.0" y="-106.0" width="14" height="14" />
+      <rect x="-78.0" y="-88.0" width="14" height="14" />
+      <rect x="-78.0" y="-70.0" width="14" height="14" />
+      <rect x="-78.0" y="-52.0" width="14" height="14" />
+      <rect x="-78.0" y="-34.0" width="14" height="14" />
+      <rect x="-78.0" y="-16.0" width="14" height="14" />
+      <rect x="-78.0" y="2.0" width="14" height="14" />
+      <rect x="-78.0" y="20.0" width="14" height="14" />
+      <rect x="-78.0" y="38.0" width="14" height="14" />
+      <rect x="-78.0" y="56.0" width="14" height="14" />
+      <rect x="-78.0" y="74.0" width="14" height="14" />
+      <rect x="-78.0" y="92.0" width="14" height="14" />
+    </g>
+
+    <!-- Rotated Grid Rows (Right component with rightmost column center adjusted for 30° rotation offset to be 14mm from right edge +105) -->
+    <g id="rotated-grid" transform="translate(84.938, 0)">
+      <g transform="translate(0, -61.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, -43.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, -25.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, -7.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, 10.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, 28.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, 46.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, 64.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+        <rect x="-14.0" y="-7" width="14" height="14" />
+        <rect x="0.0" y="-7" width="14" height="14" />
+      </g>
+      <g transform="translate(0, 82.5) rotate(30)">
+        <rect x="-28.0" y="-7" width="14" height="14" />
+      </g>
+    </g>
+  </g>
+</svg>
