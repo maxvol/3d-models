@@ -47,3 +47,6 @@ Checks run by the script: no part overlaps, strings clear everything, bridge bar
 - Body outline is now an ellipse (nose at x = 448, 196 mm max width, centre x = 591) cut off by the flat tail plane at x = 712, which is 104 mm wide. That flat end under the tuning block is the only straight edge besides the cutaway.
 - The treble-side (+y) cutaway still holds the body to about 42 mm half-width until x = 535, then blends into the ellipse by x = 600.
 - Lower strap button moved with the outline: x about 690, y about -70 (outside the tuning block). Checks all clean, total length 734 mm.
+
+## v5d - shorter cutaway
+- Cutaway now holds the 42 mm half-width only to x = 500 (just past fret 24 at 487.5 and the fretboard end) and blends back into the oval by x = 565.
