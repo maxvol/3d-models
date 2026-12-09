@@ -25,3 +25,25 @@ Checks run by the script: no part overlaps, strings clear everything, bridge bar
 - Printed ridge at x~668 (5 mm tall) takes the steep string drop (~277 N per string group); saddle break ~11 deg, ~78 N on the plate, bridge deflection 0.67 mm vs 1.8 mm stop gap.
 - Knobs stay on top of the tail (not on the rim). Worms vertical, knobs same level.
 - Checks: no overlaps, no invalid solids, all parts fit 256x256. String/tail-housing hits are ignored below 0.8 mm3 (numerical slivers) - verify in the slicer that the string path is clear.
+
+## v5 - 24 frets, cutaway, rounded body, strap buttons, knee rest (total length still 734 mm)
+- **Frets / fretboard:** 24 frets (fret 24 at x = 487.5), fretboard ends at x = 500. Fretboard1 + Fretboard2 are still split at x = 250.
+- **String order:** now a right-handed layout. Treble E on the +y side (upper edge in FreeCAD top view, neck pointing left), bass E on the -y side. The tuners and ridge grooves follow the same order.
+- **Cutaway:** on the treble (+y) side. The body stays about 42 mm either side of the centreline from the neck to x = 535 (past fret 24), then sweeps out in a rounded horn to full width by x = 600. The bass (-y) side is a fully rounded shoulder. The front edge where the body meets the neck is short and has rounded corners.
+- **Tail:** rounded corners. Only the flat end plane at x = 712 (46 mm half-width, under the tuning block, with a 12 mm solid end block) touches the floor.
+- **Soundhole:** moved to x = 600, diameter 60 (it was under the fretboard at x = 506). Seam positions unchanged.
+- **Knee rest:** tried a wedge shelf and a lobe, then removed both again (not in the model). `Rim_rear_B` is back to 74 mm wide.
+- **Fix:** the front rim used to be exported as one half only (the other half was dropped by the script), so one side wall was missing in all earlier versions. It is now exported as `Rim_front_A` (bass side) and `Rim_front_B` (treble side). Reprint/replace any old `Rim_front.stl`.
+- **Strap buttons:** `Strap_button_heel` goes into a 6.3 mm hole in the underside of the heel (x = 435, centreline). `Strap_button_tail` goes into a boss on the inside of the rim on the bass side, outside the tuning block (x about 690, y about -118). Print the buttons head-down (the STLs are oriented that way), glue the posts into the holes with epoxy, and loop the strap around the post. The tail boss is part of `Rim_rear_A`.
+- **Checks (all clean):** no overlaps, no invalid solids, no string collisions, nothing past the end plane, all parts fit 256x256 mm.
+- **Not tested:** the strap buttons and knee rest are not load-tested; the posts are 6 mm printed plastic, so print them in PET-CF and use epoxy.
+
+## v5b - rounder body
+- No straight edges on the outline except the 92 mm flat end under the tuning block (x = 712, +-46 mm). The front of the body is a rounded nose (no flat front edge), the bass side is one big round shoulder, and the tail corners are rounded.
+- Treble-side cutaway still holds the body about 42 mm either side of the centreline until x = 535.
+- Checks all clean; total length 734 mm.
+
+## v5c - oval body
+- Body outline is now an ellipse (nose at x = 448, 196 mm max width, centre x = 591) cut off by the flat tail plane at x = 712, which is 104 mm wide. That flat end under the tuning block is the only straight edge besides the cutaway.
+- The treble-side (+y) cutaway still holds the body to about 42 mm half-width until x = 535, then blends into the ellipse by x = 600.
+- Lower strap button moved with the outline: x about 690, y about -70 (outside the tuning block). Checks all clean, total length 734 mm.
